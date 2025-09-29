@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\bin\Debug\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\bin\Debug\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\bin\Debug\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\obj\Debug\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\obj\Debug\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\obj\Debug\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion\obj\Debug\Check-VOWEL-in-Sent-Use-Inbuild-fun-&-Recursion.pdb

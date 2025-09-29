@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Rev-2-word-in-sentence-simple-c#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FCFE025D-22AD-46DC-AEC6-1277DCE8BED7}|Rev-2-word-in-sentence-simple-c#\\Rev-2-word-in-sentence-simple-c#.csproj|c:\\users\\pooja\\desktop\\console-program-string\\rev-2-word-in-sentence-simple-c#\\rev-2-word-in-sentence-simple-c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCFE025D-22AD-46DC-AEC6-1277DCE8BED7}|Rev-2-word-in-sentence-simple-c#\\Rev-2-word-in-sentence-simple-c#.csproj|solutionrelative:rev-2-word-in-sentence-simple-c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Rev-2-word-in-sentence-simple-c#\\Rev-2-word-in-sentence-simple-c#\\Program.cs",
+              "RelativeDocumentMoniker": "Rev-2-word-in-sentence-simple-c#\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Rev-2-word-in-sentence-simple-c#\\Rev-2-word-in-sentence-simple-c#\\Program.cs",
+              "RelativeToolTip": "Rev-2-word-in-sentence-simple-c#\\Program.cs",
+              "ViewState": "AgIAABUAAACAZmZmZmYSwB4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T08:50:59.508Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

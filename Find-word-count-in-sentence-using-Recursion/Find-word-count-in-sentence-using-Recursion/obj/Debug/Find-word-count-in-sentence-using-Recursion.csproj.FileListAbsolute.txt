@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Find-word-count-in-sentence-using-Recursion\Find-word-count-in-sentence-using-Recursion\bin\Debug\Find-word-count-in-sentence-using-Recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Find-word-count-in-sentence-using-Recursion\Find-word-count-in-sentence-using-Recursion\bin\Debug\Find-word-count-in-sentence-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Find-word-count-in-sentence-using-Recursion\Find-word-count-in-sentence-using-Recursion\bin\Debug\Find-word-count-in-sentence-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Find-word-count-in-sentence-using-Recursion\Find-word-count-in-sentence-using-Recursion\obj\Debug\Find-word-count-in-sentence-using-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Find-word-count-in-sentence-using-Recursion\Find-word-count-in-sentence-using-Recursion\obj\Debug\Find-word-count-in-sentence-using-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Find-word-count-in-sentence-using-Recursion\Find-word-count-in-sentence-using-Recursion\obj\Debug\Find-word-count-in-sentence-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Find-word-count-in-sentence-using-Recursion\Find-word-count-in-sentence-using-Recursion\obj\Debug\Find-word-count-in-sentence-using-Recursion.pdb

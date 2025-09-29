@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Find-largest-element-in-string-Array", "Find-largest-element-in-string-Array\Find-largest-element-in-string-Array.csproj", "{2E5B75CC-1BC5-4AA7-A977-47AFE3F9EDCF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2E5B75CC-1BC5-4AA7-A977-47AFE3F9EDCF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E5B75CC-1BC5-4AA7-A977-47AFE3F9EDCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E5B75CC-1BC5-4AA7-A977-47AFE3F9EDCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E5B75CC-1BC5-4AA7-A977-47AFE3F9EDCF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {72334E9E-FAA2-4A30-ACC5-D33759FE5C37}
+	EndGlobalSection
+EndGlobal

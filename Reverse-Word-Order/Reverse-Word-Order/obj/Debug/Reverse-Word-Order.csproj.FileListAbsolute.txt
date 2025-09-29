@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-Word-Order\Reverse-Word-Order\bin\Debug\Reverse-Word-Order.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-Word-Order\Reverse-Word-Order\bin\Debug\Reverse-Word-Order.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-Word-Order\Reverse-Word-Order\bin\Debug\Reverse-Word-Order.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-Word-Order\Reverse-Word-Order\obj\Debug\Reverse-Word-Order.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-Word-Order\Reverse-Word-Order\obj\Debug\Reverse-Word-Order.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-Word-Order\Reverse-Word-Order\obj\Debug\Reverse-Word-Order.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-Word-Order\Reverse-Word-Order\obj\Debug\Reverse-Word-Order.pdb

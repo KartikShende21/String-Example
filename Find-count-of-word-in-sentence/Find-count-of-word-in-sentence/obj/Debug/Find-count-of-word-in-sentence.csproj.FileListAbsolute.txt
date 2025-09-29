@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Find-count-of-word-in-sentence\Find-count-of-word-in-sentence\bin\Debug\Find-count-of-word-in-sentence.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Find-count-of-word-in-sentence\Find-count-of-word-in-sentence\bin\Debug\Find-count-of-word-in-sentence.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Find-count-of-word-in-sentence\Find-count-of-word-in-sentence\bin\Debug\Find-count-of-word-in-sentence.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Find-count-of-word-in-sentence\Find-count-of-word-in-sentence\obj\Debug\Find-count-of-word-in-sentence.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Find-count-of-word-in-sentence\Find-count-of-word-in-sentence\obj\Debug\Find-count-of-word-in-sentence.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Find-count-of-word-in-sentence\Find-count-of-word-in-sentence\obj\Debug\Find-count-of-word-in-sentence.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Find-count-of-word-in-sentence\Find-count-of-word-in-sentence\obj\Debug\Find-count-of-word-in-sentence.pdb

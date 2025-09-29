@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-element-in-senten-witout-array-use-recursion\Rev-2-element-in-senten-witout-array-use-recursion\bin\Debug\Rev-2-element-in-senten-witout-array-use-recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-element-in-senten-witout-array-use-recursion\Rev-2-element-in-senten-witout-array-use-recursion\bin\Debug\Rev-2-element-in-senten-witout-array-use-recursion.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-element-in-senten-witout-array-use-recursion\Rev-2-element-in-senten-witout-array-use-recursion\bin\Debug\Rev-2-element-in-senten-witout-array-use-recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-element-in-senten-witout-array-use-recursion\Rev-2-element-in-senten-witout-array-use-recursion\obj\Debug\Rev-2-element-in-senten-witout-array-use-recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-element-in-senten-witout-array-use-recursion\Rev-2-element-in-senten-witout-array-use-recursion\obj\Debug\Rev-2-element-in-senten-witout-array-use-recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-element-in-senten-witout-array-use-recursion\Rev-2-element-in-senten-witout-array-use-recursion\obj\Debug\Rev-2-element-in-senten-witout-array-use-recursion.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-element-in-senten-witout-array-use-recursion\Rev-2-element-in-senten-witout-array-use-recursion\obj\Debug\Rev-2-element-in-senten-witout-array-use-recursion.pdb

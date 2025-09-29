@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Print-ASCCI-Value\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21EF59DA-2B83-49E0-B9A6-715B89046615}|Print-ASCCI-Value\\Print-ASCCI-Value.csproj|c:\\users\\pooja\\desktop\\console-program-string\\print-ascci-value\\print-ascci-value\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21EF59DA-2B83-49E0-B9A6-715B89046615}|Print-ASCCI-Value\\Print-ASCCI-Value.csproj|solutionrelative:print-ascci-value\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Print-ASCCI-Value\\Print-ASCCI-Value\\Program.cs",
+              "RelativeDocumentMoniker": "Print-ASCCI-Value\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Print-ASCCI-Value\\Print-ASCCI-Value\\Program.cs",
+              "RelativeToolTip": "Print-ASCCI-Value\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T10:03:57.776Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

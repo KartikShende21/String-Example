@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Check-Up-Low-Case-in-string-use-1-obj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97176933-F0F8-4833-89F4-662B0C096D13}|Check-Up-Low-Case-in-string-use-1-obj\\Check-Up-Low-Case-in-string-use-1-obj.csproj|c:\\users\\pooja\\desktop\\console-program-string\\check-up-low-case-in-string-use-1-obj\\check-up-low-case-in-string-use-1-obj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97176933-F0F8-4833-89F4-662B0C096D13}|Check-Up-Low-Case-in-string-use-1-obj\\Check-Up-Low-Case-in-string-use-1-obj.csproj|solutionrelative:check-up-low-case-in-string-use-1-obj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Check-Up-Low-Case-in-string-use-1-obj\\Check-Up-Low-Case-in-string-use-1-obj\\Program.cs",
+              "RelativeDocumentMoniker": "Check-Up-Low-Case-in-string-use-1-obj\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Check-Up-Low-Case-in-string-use-1-obj\\Check-Up-Low-Case-in-string-use-1-obj\\Program.cs",
+              "RelativeToolTip": "Check-Up-Low-Case-in-string-use-1-obj\\Program.cs",
+              "ViewState": "AgIAAAUAAABAMzMzMzMbwBEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T10:53:17.026Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

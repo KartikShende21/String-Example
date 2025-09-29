@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Remove-dup-from-str-use-recursion-print-dupcount", "Remove-dup-from-str-use-recursion-print-dupcount\Remove-dup-from-str-use-recursion-print-dupcount.csproj", "{864F9917-3AF6-41B3-936A-BCA62170FCE7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{864F9917-3AF6-41B3-936A-BCA62170FCE7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{864F9917-3AF6-41B3-936A-BCA62170FCE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{864F9917-3AF6-41B3-936A-BCA62170FCE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{864F9917-3AF6-41B3-936A-BCA62170FCE7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {48813CF6-A5BD-4B58-B277-5B10DC81BE23}
+	EndGlobalSection
+EndGlobal

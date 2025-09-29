@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reverse-Second-Element-In-Sentence-Without-Array", "Reverse-Second-Element-In-Sentence-Without-Array\Reverse-Second-Element-In-Sentence-Without-Array.csproj", "{081EFF27-C3C8-4E83-BE4D-09EF79846ABE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{081EFF27-C3C8-4E83-BE4D-09EF79846ABE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{081EFF27-C3C8-4E83-BE4D-09EF79846ABE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{081EFF27-C3C8-4E83-BE4D-09EF79846ABE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{081EFF27-C3C8-4E83-BE4D-09EF79846ABE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BA5F597B-033C-435E-AD14-F9D10EE014F0}
+	EndGlobalSection
+EndGlobal

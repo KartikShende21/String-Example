@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-merdge-then-rev\Rev-2-word-merdge-then-rev\bin\Debug\Rev-2-word-merdge-then-rev.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-merdge-then-rev\Rev-2-word-merdge-then-rev\bin\Debug\Rev-2-word-merdge-then-rev.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-merdge-then-rev\Rev-2-word-merdge-then-rev\bin\Debug\Rev-2-word-merdge-then-rev.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-merdge-then-rev\Rev-2-word-merdge-then-rev\obj\Debug\Rev-2-word-merdge-then-rev.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-merdge-then-rev\Rev-2-word-merdge-then-rev\obj\Debug\Rev-2-word-merdge-then-rev.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-merdge-then-rev\Rev-2-word-merdge-then-rev\obj\Debug\Rev-2-word-merdge-then-rev.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-merdge-then-rev\Rev-2-word-merdge-then-rev\obj\Debug\Rev-2-word-merdge-then-rev.pdb

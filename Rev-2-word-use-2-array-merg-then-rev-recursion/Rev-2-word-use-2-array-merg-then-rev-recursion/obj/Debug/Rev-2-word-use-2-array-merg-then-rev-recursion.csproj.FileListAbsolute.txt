@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-use-2-array-merg-then-rev-recursion\Rev-2-word-use-2-array-merg-then-rev-recursion\bin\Debug\Rev-2-word-use-2-array-merg-then-rev-recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-use-2-array-merg-then-rev-recursion\Rev-2-word-use-2-array-merg-then-rev-recursion\bin\Debug\Rev-2-word-use-2-array-merg-then-rev-recursion.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-use-2-array-merg-then-rev-recursion\Rev-2-word-use-2-array-merg-then-rev-recursion\bin\Debug\Rev-2-word-use-2-array-merg-then-rev-recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-use-2-array-merg-then-rev-recursion\Rev-2-word-use-2-array-merg-then-rev-recursion\obj\Debug\Rev-2-word-use-2-array-merg-then-rev-recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-use-2-array-merg-then-rev-recursion\Rev-2-word-use-2-array-merg-then-rev-recursion\obj\Debug\Rev-2-word-use-2-array-merg-then-rev-recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-use-2-array-merg-then-rev-recursion\Rev-2-word-use-2-array-merg-then-rev-recursion\obj\Debug\Rev-2-word-use-2-array-merg-then-rev-recursion.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-use-2-array-merg-then-rev-recursion\Rev-2-word-use-2-array-merg-then-rev-recursion\obj\Debug\Rev-2-word-use-2-array-merg-then-rev-recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-use-2-array-merg-then-rev-recursion\Rev-2-word-use-2-array-merg-then-rev-recursion\obj\Debug\Rev-2-word-use-2-array-merg-then-rev-recursion.exe.config

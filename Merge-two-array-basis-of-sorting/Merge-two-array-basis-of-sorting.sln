@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Merge-two-array-basis-of-sorting", "Merge-two-array-basis-of-sorting\Merge-two-array-basis-of-sorting.csproj", "{E3CF3BD7-E1F6-435A-9D99-2436836508D9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E3CF3BD7-E1F6-435A-9D99-2436836508D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3CF3BD7-E1F6-435A-9D99-2436836508D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3CF3BD7-E1F6-435A-9D99-2436836508D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3CF3BD7-E1F6-435A-9D99-2436836508D9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1BF38B9B-7BC2-47B4-8EC5-3F06711CFB10}
+	EndGlobalSection
+EndGlobal

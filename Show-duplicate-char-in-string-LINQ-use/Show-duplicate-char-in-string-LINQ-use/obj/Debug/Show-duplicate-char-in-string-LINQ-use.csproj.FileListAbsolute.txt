@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Show-duplicate-char-in-string-LINQ-use\Show-duplicate-char-in-string-LINQ-use\bin\Debug\Show-duplicate-char-in-string-LINQ-use.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Show-duplicate-char-in-string-LINQ-use\Show-duplicate-char-in-string-LINQ-use\bin\Debug\Show-duplicate-char-in-string-LINQ-use.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Show-duplicate-char-in-string-LINQ-use\Show-duplicate-char-in-string-LINQ-use\bin\Debug\Show-duplicate-char-in-string-LINQ-use.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Show-duplicate-char-in-string-LINQ-use\Show-duplicate-char-in-string-LINQ-use\obj\Debug\Show-duplicate-char-in-string-LINQ-use.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Show-duplicate-char-in-string-LINQ-use\Show-duplicate-char-in-string-LINQ-use\obj\Debug\Show-duplicate-char-in-string-LINQ-use.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Show-duplicate-char-in-string-LINQ-use\Show-duplicate-char-in-string-LINQ-use\obj\Debug\Show-duplicate-char-in-string-LINQ-use.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Show-duplicate-char-in-string-LINQ-use\Show-duplicate-char-in-string-LINQ-use\obj\Debug\Show-duplicate-char-in-string-LINQ-use.pdb

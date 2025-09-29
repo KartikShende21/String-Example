@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-sentence-using-Recursion\Check-VOWEL-in-sentence-using-Recursion\bin\Debug\Check-VOWEL-in-sentence-using-Recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-sentence-using-Recursion\Check-VOWEL-in-sentence-using-Recursion\bin\Debug\Check-VOWEL-in-sentence-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-sentence-using-Recursion\Check-VOWEL-in-sentence-using-Recursion\bin\Debug\Check-VOWEL-in-sentence-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-sentence-using-Recursion\Check-VOWEL-in-sentence-using-Recursion\obj\Debug\Check-VOWEL-in-sentence-using-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-sentence-using-Recursion\Check-VOWEL-in-sentence-using-Recursion\obj\Debug\Check-VOWEL-in-sentence-using-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-sentence-using-Recursion\Check-VOWEL-in-sentence-using-Recursion\obj\Debug\Check-VOWEL-in-sentence-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-sentence-using-Recursion\Check-VOWEL-in-sentence-using-Recursion\obj\Debug\Check-VOWEL-in-sentence-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Check-VOWEL-in-sentence-using-Recursion\Check-VOWEL-in-sentence-using-Recursion\obj\Debug\Check-VOWEL-in-sentence-using-Recursion.exe.config

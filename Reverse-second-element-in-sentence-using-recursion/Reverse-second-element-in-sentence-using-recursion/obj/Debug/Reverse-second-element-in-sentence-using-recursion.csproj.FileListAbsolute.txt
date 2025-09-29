@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-element-in-sentence-using-recursion\Reverse-second-element-in-sentence-using-recursion\bin\Debug\Reverse-second-element-in-sentence-using-recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-element-in-sentence-using-recursion\Reverse-second-element-in-sentence-using-recursion\bin\Debug\Reverse-second-element-in-sentence-using-recursion.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-element-in-sentence-using-recursion\Reverse-second-element-in-sentence-using-recursion\bin\Debug\Reverse-second-element-in-sentence-using-recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-element-in-sentence-using-recursion\Reverse-second-element-in-sentence-using-recursion\obj\Debug\Reverse-second-element-in-sentence-using-recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-element-in-sentence-using-recursion\Reverse-second-element-in-sentence-using-recursion\obj\Debug\Reverse-second-element-in-sentence-using-recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-element-in-sentence-using-recursion\Reverse-second-element-in-sentence-using-recursion\obj\Debug\Reverse-second-element-in-sentence-using-recursion.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-element-in-sentence-using-recursion\Reverse-second-element-in-sentence-using-recursion\obj\Debug\Reverse-second-element-in-sentence-using-recursion.pdb

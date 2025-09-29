@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Print-ASCCI-Value\Print-ASCCI-Value\bin\Debug\Print-ASCCI-Value.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Print-ASCCI-Value\Print-ASCCI-Value\bin\Debug\Print-ASCCI-Value.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Print-ASCCI-Value\Print-ASCCI-Value\bin\Debug\Print-ASCCI-Value.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Print-ASCCI-Value\Print-ASCCI-Value\obj\Debug\Print-ASCCI-Value.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Print-ASCCI-Value\Print-ASCCI-Value\obj\Debug\Print-ASCCI-Value.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Print-ASCCI-Value\Print-ASCCI-Value\obj\Debug\Print-ASCCI-Value.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Print-ASCCI-Value\Print-ASCCI-Value\obj\Debug\Print-ASCCI-Value.pdb

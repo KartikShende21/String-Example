@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Validation-check-string-is-given-renge\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31E5B37A-F038-4D1A-86E2-D892A70E8278}|Validation-check-string-is-given-renge\\Validation-check-string-is-given-renge.csproj|c:\\users\\pooja\\desktop\\console-program-string\\validation-check-string-is-given-renge\\validation-check-string-is-given-renge\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E5B37A-F038-4D1A-86E2-D892A70E8278}|Validation-check-string-is-given-renge\\Validation-check-string-is-given-renge.csproj|solutionrelative:validation-check-string-is-given-renge\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Validation-check-string-is-given-renge\\Validation-check-string-is-given-renge\\Program.cs",
+              "RelativeDocumentMoniker": "Validation-check-string-is-given-renge\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Validation-check-string-is-given-renge\\Validation-check-string-is-given-renge\\Program.cs",
+              "RelativeToolTip": "Validation-check-string-is-given-renge\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T09:57:23.159Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

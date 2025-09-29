@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Dup-char-show-in-string-using-array\Dup-char-show-in-string-using-array\bin\Debug\Dup-char-show-in-string-using-array.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Dup-char-show-in-string-using-array\Dup-char-show-in-string-using-array\bin\Debug\Dup-char-show-in-string-using-array.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Dup-char-show-in-string-using-array\Dup-char-show-in-string-using-array\bin\Debug\Dup-char-show-in-string-using-array.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Dup-char-show-in-string-using-array\Dup-char-show-in-string-using-array\obj\Debug\Dup-char-show-in-string-using-array.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Dup-char-show-in-string-using-array\Dup-char-show-in-string-using-array\obj\Debug\Dup-char-show-in-string-using-array.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Dup-char-show-in-string-using-array\Dup-char-show-in-string-using-array\obj\Debug\Dup-char-show-in-string-using-array.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Dup-char-show-in-string-using-array\Dup-char-show-in-string-using-array\obj\Debug\Dup-char-show-in-string-using-array.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Dup-char-show-in-string-using-array\Dup-char-show-in-string-using-array\obj\Debug\Dup-char-show-in-string-using-array.exe.config

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Find-dup-in-sentence-without-array", "Find-dup-in-sentence-without-array\Find-dup-in-sentence-without-array.csproj", "{951BA8CB-F057-4D36-A0C1-8025A9B36A52}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{951BA8CB-F057-4D36-A0C1-8025A9B36A52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{951BA8CB-F057-4D36-A0C1-8025A9B36A52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{951BA8CB-F057-4D36-A0C1-8025A9B36A52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{951BA8CB-F057-4D36-A0C1-8025A9B36A52}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {05EB9535-DF79-4221-9979-FD5CF45A8275}
+	EndGlobalSection
+EndGlobal

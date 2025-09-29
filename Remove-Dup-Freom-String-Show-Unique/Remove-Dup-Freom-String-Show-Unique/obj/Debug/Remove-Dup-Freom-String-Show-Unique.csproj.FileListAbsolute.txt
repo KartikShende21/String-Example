@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-Dup-Freom-String-Show-Unique\Remove-Dup-Freom-String-Show-Unique\bin\Debug\Remove-Dup-Freom-String-Show-Unique.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-Dup-Freom-String-Show-Unique\Remove-Dup-Freom-String-Show-Unique\bin\Debug\Remove-Dup-Freom-String-Show-Unique.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-Dup-Freom-String-Show-Unique\Remove-Dup-Freom-String-Show-Unique\bin\Debug\Remove-Dup-Freom-String-Show-Unique.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-Dup-Freom-String-Show-Unique\Remove-Dup-Freom-String-Show-Unique\obj\Debug\Remove-Dup-Freom-String-Show-Unique.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-Dup-Freom-String-Show-Unique\Remove-Dup-Freom-String-Show-Unique\obj\Debug\Remove-Dup-Freom-String-Show-Unique.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-Dup-Freom-String-Show-Unique\Remove-Dup-Freom-String-Show-Unique\obj\Debug\Remove-Dup-Freom-String-Show-Unique.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-Dup-Freom-String-Show-Unique\Remove-Dup-Freom-String-Show-Unique\obj\Debug\Remove-Dup-Freom-String-Show-Unique.pdb

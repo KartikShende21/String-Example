@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-in-sentence-simple-c#\Rev-2-word-in-sentence-simple-c#\bin\Debug\Rev-2-word-in-sentence-simple-c#.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-in-sentence-simple-c#\Rev-2-word-in-sentence-simple-c#\bin\Debug\Rev-2-word-in-sentence-simple-c#.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-in-sentence-simple-c#\Rev-2-word-in-sentence-simple-c#\bin\Debug\Rev-2-word-in-sentence-simple-c#.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-in-sentence-simple-c#\Rev-2-word-in-sentence-simple-c#\obj\Debug\Rev-2-word-in-sentence-simple-c#.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-in-sentence-simple-c#\Rev-2-word-in-sentence-simple-c#\obj\Debug\Rev-2-word-in-sentence-simple-c#.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-in-sentence-simple-c#\Rev-2-word-in-sentence-simple-c#\obj\Debug\Rev-2-word-in-sentence-simple-c#.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-in-sentence-simple-c#\Rev-2-word-in-sentence-simple-c#\obj\Debug\Rev-2-word-in-sentence-simple-c#.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Rev-2-word-in-sentence-simple-c#\Rev-2-word-in-sentence-simple-c#\obj\Debug\Rev-2-word-in-sentence-simple-c#.exe.config

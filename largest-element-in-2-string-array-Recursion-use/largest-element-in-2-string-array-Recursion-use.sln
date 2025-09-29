@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "largest-element-in-2-string-array-Recursion-use", "largest-element-in-2-string-array-Recursion-use\largest-element-in-2-string-array-Recursion-use.csproj", "{30F57414-CEBF-465D-822C-8CE9D2A38149}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{30F57414-CEBF-465D-822C-8CE9D2A38149}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30F57414-CEBF-465D-822C-8CE9D2A38149}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30F57414-CEBF-465D-822C-8CE9D2A38149}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30F57414-CEBF-465D-822C-8CE9D2A38149}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F9E72684-9165-4312-B890-2ECE7BDE7232}
+	EndGlobalSection
+EndGlobal

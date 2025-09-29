@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Revesre-Sentence\Revesre-Sentence\bin\Debug\Revesre-Sentence.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Revesre-Sentence\Revesre-Sentence\bin\Debug\Revesre-Sentence.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Revesre-Sentence\Revesre-Sentence\bin\Debug\Revesre-Sentence.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Revesre-Sentence\Revesre-Sentence\obj\Debug\Revesre-Sentence.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Revesre-Sentence\Revesre-Sentence\obj\Debug\Revesre-Sentence.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Revesre-Sentence\Revesre-Sentence\obj\Debug\Revesre-Sentence.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Revesre-Sentence\Revesre-Sentence\obj\Debug\Revesre-Sentence.pdb

@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Remove-dup-from-str-use-recursion-print-dupcount\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{864F9917-3AF6-41B3-936A-BCA62170FCE7}|Remove-dup-from-str-use-recursion-print-dupcount\\Remove-dup-from-str-use-recursion-print-dupcount.csproj|c:\\users\\pooja\\desktop\\console-program-string\\remove-dup-from-str-use-recursion-print-dupcount\\remove-dup-from-str-use-recursion-print-dupcount\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{864F9917-3AF6-41B3-936A-BCA62170FCE7}|Remove-dup-from-str-use-recursion-print-dupcount\\Remove-dup-from-str-use-recursion-print-dupcount.csproj|solutionrelative:remove-dup-from-str-use-recursion-print-dupcount\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Remove-dup-from-str-use-recursion-print-dupcount\\Remove-dup-from-str-use-recursion-print-dupcount\\Program.cs",
+              "RelativeDocumentMoniker": "Remove-dup-from-str-use-recursion-print-dupcount\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Remove-dup-from-str-use-recursion-print-dupcount\\Remove-dup-from-str-use-recursion-print-dupcount\\Program.cs",
+              "RelativeToolTip": "Remove-dup-from-str-use-recursion-print-dupcount\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAwD0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T11:11:37.05Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

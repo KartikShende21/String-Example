@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Check-dup-in-sentence-using-LINQ-method\Check-dup-in-sentence-using-LINQ-method\bin\Debug\Check-dup-in-sentence-using-LINQ-method.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Check-dup-in-sentence-using-LINQ-method\Check-dup-in-sentence-using-LINQ-method\bin\Debug\Check-dup-in-sentence-using-LINQ-method.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Check-dup-in-sentence-using-LINQ-method\Check-dup-in-sentence-using-LINQ-method\bin\Debug\Check-dup-in-sentence-using-LINQ-method.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Check-dup-in-sentence-using-LINQ-method\Check-dup-in-sentence-using-LINQ-method\obj\Debug\Check-dup-in-sentence-using-LINQ-method.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Check-dup-in-sentence-using-LINQ-method\Check-dup-in-sentence-using-LINQ-method\obj\Debug\Check-dup-in-sentence-using-LINQ-method.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Check-dup-in-sentence-using-LINQ-method\Check-dup-in-sentence-using-LINQ-method\obj\Debug\Check-dup-in-sentence-using-LINQ-method.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Check-dup-in-sentence-using-LINQ-method\Check-dup-in-sentence-using-LINQ-method\obj\Debug\Check-dup-in-sentence-using-LINQ-method.pdb

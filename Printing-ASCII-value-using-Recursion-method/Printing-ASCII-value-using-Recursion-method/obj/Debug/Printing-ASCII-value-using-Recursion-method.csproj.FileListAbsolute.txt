@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Printing-ASCII-value-using-Recursion-method\Printing-ASCII-value-using-Recursion-method\bin\Debug\Printing-ASCII-value-using-Recursion-method.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Printing-ASCII-value-using-Recursion-method\Printing-ASCII-value-using-Recursion-method\bin\Debug\Printing-ASCII-value-using-Recursion-method.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Printing-ASCII-value-using-Recursion-method\Printing-ASCII-value-using-Recursion-method\bin\Debug\Printing-ASCII-value-using-Recursion-method.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Printing-ASCII-value-using-Recursion-method\Printing-ASCII-value-using-Recursion-method\obj\Debug\Printing-ASCII-value-using-Recursion-method.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Printing-ASCII-value-using-Recursion-method\Printing-ASCII-value-using-Recursion-method\obj\Debug\Printing-ASCII-value-using-Recursion-method.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Printing-ASCII-value-using-Recursion-method\Printing-ASCII-value-using-Recursion-method\obj\Debug\Printing-ASCII-value-using-Recursion-method.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Printing-ASCII-value-using-Recursion-method\Printing-ASCII-value-using-Recursion-method\obj\Debug\Printing-ASCII-value-using-Recursion-method.pdb

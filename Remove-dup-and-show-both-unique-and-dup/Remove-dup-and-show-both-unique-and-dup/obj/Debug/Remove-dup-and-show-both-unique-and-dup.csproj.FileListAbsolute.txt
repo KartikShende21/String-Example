@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-dup-and-show-both-unique-and-dup\Remove-dup-and-show-both-unique-and-dup\bin\Debug\Remove-dup-and-show-both-unique-and-dup.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-dup-and-show-both-unique-and-dup\Remove-dup-and-show-both-unique-and-dup\bin\Debug\Remove-dup-and-show-both-unique-and-dup.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-dup-and-show-both-unique-and-dup\Remove-dup-and-show-both-unique-and-dup\bin\Debug\Remove-dup-and-show-both-unique-and-dup.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-dup-and-show-both-unique-and-dup\Remove-dup-and-show-both-unique-and-dup\obj\Debug\Remove-dup-and-show-both-unique-and-dup.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-dup-and-show-both-unique-and-dup\Remove-dup-and-show-both-unique-and-dup\obj\Debug\Remove-dup-and-show-both-unique-and-dup.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-dup-and-show-both-unique-and-dup\Remove-dup-and-show-both-unique-and-dup\obj\Debug\Remove-dup-and-show-both-unique-and-dup.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Remove-dup-and-show-both-unique-and-dup\Remove-dup-and-show-both-unique-and-dup\obj\Debug\Remove-dup-and-show-both-unique-and-dup.pdb

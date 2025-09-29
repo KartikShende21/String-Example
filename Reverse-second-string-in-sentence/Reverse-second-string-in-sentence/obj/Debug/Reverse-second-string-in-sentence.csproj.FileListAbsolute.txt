@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-string-in-sentence\Reverse-second-string-in-sentence\bin\Debug\Reverse-second-string-in-sentence.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-string-in-sentence\Reverse-second-string-in-sentence\bin\Debug\Reverse-second-string-in-sentence.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-string-in-sentence\Reverse-second-string-in-sentence\bin\Debug\Reverse-second-string-in-sentence.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-string-in-sentence\Reverse-second-string-in-sentence\obj\Debug\Reverse-second-string-in-sentence.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-string-in-sentence\Reverse-second-string-in-sentence\obj\Debug\Reverse-second-string-in-sentence.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-string-in-sentence\Reverse-second-string-in-sentence\obj\Debug\Reverse-second-string-in-sentence.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Reverse-second-string-in-sentence\Reverse-second-string-in-sentence\obj\Debug\Reverse-second-string-in-sentence.pdb
